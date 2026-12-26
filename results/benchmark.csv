@@ -1,0 +1,5 @@
+case,runs,events,base_ms,profile_ms,overhead_percent
+arithmetic_small,7,32,24.272,25.853,6.5
+arithmetic_medium,7,302,22.231,25.025,12.6
+arithmetic_large,7,1002,28.511,30.009,5.3
+branching,7,28,18.746,20.734,10.6

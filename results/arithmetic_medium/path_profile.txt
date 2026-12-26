@@ -1,0 +1,6 @@
+path	calls	inclusive_us	self_us	mean_us
+main	1	1173.300	192.900	1173.300
+main -> first	30	784.900	219.400	26.163
+main -> first -> work	60	565.500	565.500	9.425
+main -> second	30	195.500	71.600	6.517
+main -> second -> work	30	123.900	123.900	4.130

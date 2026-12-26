@@ -1,0 +1,4 @@
+path	calls	inclusive_us	self_us	mean_us
+main	1	67.900	38.200	67.900
+main -> choose	5	29.700	29.300	5.940
+main -> choose -> square	8	0.400	0.400	0.050
